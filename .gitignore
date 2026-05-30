@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env
+.env
+
+# Chroma DB (generated at runtime)
+data/chroma/
+
+# Node (if frontend tooling added later)
+node_modules/

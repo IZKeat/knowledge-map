@@ -1,0 +1,8 @@
+// HTTP client for backend communication (NFR-6: graceful degradation when backend unavailable)
+// fetchGraph()
+// createNote(note)
+// updateNote(id, note)
+// deleteNote(id)
+// acceptLink(link)
+// deleteLink(a, b)
+// uploadFile(file)
