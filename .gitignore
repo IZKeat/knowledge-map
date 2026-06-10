@@ -12,3 +12,6 @@ data/chroma/
 
 # Node (if frontend tooling added later)
 node_modules/
+
+# Editor / tool configs
+.claude/
